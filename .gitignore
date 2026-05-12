@@ -1,0 +1,36 @@
+# MATLAB / Simulink
+*.asv
+*.m~
+*.slxc
+*.autosave
+*.bak
+slprj/
+sccprj/
+codegen/
+*.mexw64
+*.mexw32
+*.mexa64
+*.o
+*.dll
+
+# Simulink cache
+*.slxc
+*.bak.m
+
+# MATLAB generated
+*.mlappinstall
+*.mltbx
+
+# Results output
+results/*.png
+results/*.pdf
+results/*.html
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
